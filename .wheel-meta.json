@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1007,
+  "structure": "umbrella",
+  "slug": "garagedoorrepairsinbrisbane-116",
+  "project": "garage-door-repairs-brisbane-quotes-explained-720043c662e57a903",
+  "parent_t1_ref": "garagedoorrepairsinbrisbane-157",
+  "node_role": "feeder",
+  "money_target": "garagedoorrepairsinbrisbane.com.au",
+  "primary_kw": "garage door repairs brisbane quotes explained",
+  "intended_url": "http://garage-door-repairs-brisbane-quotes-explained-720043c662e57a903.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "eb6a646452dd2fe9",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/garage-door-repairs-brisbane-myths-d35132e9e2bb5bfaf42d4aaae13e/",
+      "anchor": "this garage door repairs brisbane myths resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
